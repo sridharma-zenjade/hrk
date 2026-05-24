@@ -1,0 +1,1197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenjade Automation Technology Private Limited- Complete Professional Brochure</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0f3460;
+            --secondary: #1f5a96;
+            --accent: #e94560;
+            --success: #27ae60;
+            --light-bg: #f5f7fa;
+            --text-dark: #1a1a1a;
+            --text-light: #555;
+            --border: #e0e0e0;
+        }
+
+        html, body {
+            font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+            background: #fff;
+            color: var(--text-dark);
+        }
+
+        /* Page Break Styles */
+        .page {
+            page-break-after: always;
+            page-break-inside: avoid;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cover-logo {
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .cover-iso {
+            font-size: 16px;
+            letter-spacing: 1px;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .cover-title {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 30px;
+        }
+
+        .cover-subtitle {
+            font-size: 20px;
+            font-weight: 400;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            line-height: 1.6;
+        }
+
+        .cover-cta {
+            background: var(--accent);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .cover-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(233, 69, 96, 0.4);
+        }
+
+        /* Standard Page */
+        .page-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 50px;
+            min-height: 100vh;
+        }
+
+        /* Sections */
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--accent), var(--secondary));
+        }
+
+        .section-subtitle {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin: 40px 0 20px 0;
+            padding-left: 15px;
+            border-left: 5px solid var(--accent);
+        }
+
+        .section-description {
+            font-size: 16px;
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 20px;
+            max-width: 900px;
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin: 30px 0;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--accent), var(--secondary));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+            border-color: var(--secondary);
+            transform: translateY(-8px);
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        /* Lists */
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            padding: 12px 0;
+            padding-left: 35px;
+            position: relative;
+            color: var(--text-light);
+            font-size: 16px;
+            line-height: 1.6;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* Badges */
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .badge {
+            background: linear-gradient(135deg, #e8f4f8, #f0f8fc);
+            color: var(--secondary);
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            border: 1.5px solid rgba(31, 90, 150, 0.2);
+        }
+
+        /* Highlight Boxes */
+        .highlight-box {
+            background: linear-gradient(135deg, #fff8e1, #fffbf0);
+            border-left: 6px solid var(--accent);
+            border-radius: 8px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .highlight-box h4 {
+            color: var(--primary);
+            font-size: 18px;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .highlight-box p {
+            color: var(--text-light);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* Program Cards */
+        .program-card {
+            background: var(--light-bg);
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            padding: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .program-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--secondary));
+        }
+
+        .program-card h4 {
+            color: var(--primary);
+            font-size: 18px;
+            font-weight: 700;
+            margin: 15px 0 10px 0;
+        }
+
+        .program-card p {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Two Column */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .col-content h4 {
+            color: var(--primary);
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .col-content h4::before {
+            content: '';
+            width: 5px;
+            height: 30px;
+            background: var(--accent);
+        }
+
+        /* Pricing Box */
+        .pricing-section {
+            background: linear-gradient(135deg, #f0f8ff, #f5f9ff);
+            border: 3px solid var(--secondary);
+            border-radius: 12px;
+            padding: 40px;
+            margin: 30px 0;
+        }
+
+        .pricing-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(31, 90, 150, 0.1);
+            font-size: 16px;
+        }
+
+        .pricing-item strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .pricing-item span:last-child {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .pricing-total {
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 0;
+            margin-top: 20px;
+            border-top: 3px solid rgba(31, 90, 150, 0.2);
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .pricing-note {
+            color: var(--text-light);
+            font-size: 15px;
+            margin-top: 20px;
+            line-height: 1.7;
+            font-style: italic;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 40px;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -40px;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            background: var(--secondary);
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px var(--secondary);
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: -33px;
+            top: 24px;
+            width: 2px;
+            height: 30px;
+            background: var(--border);
+        }
+
+        .timeline-item:last-child::after {
+            display: none;
+        }
+
+        .timeline-title {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .timeline-desc {
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        /* Contact Grid */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .contact-card {
+            background: var(--light-bg);
+            border-left: 5px solid var(--secondary);
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .contact-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .contact-label {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .contact-value {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .contact-value a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .contact-value a:hover {
+            color: var(--accent);
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 50px 40px;
+            margin-top: 60px;
+        }
+
+        .footer p {
+            margin: 12px 0;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .footer-highlight {
+            font-weight: 700;
+            font-size: 18px;
+            margin: 20px 0;
+            letter-spacing: 0.5px;
+        }
+
+        /* Batch Dates Grid */
+        .dates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .date-badge {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 5px 20px rgba(31, 90, 150, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .date-badge:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 35px rgba(31, 90, 150, 0.3);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .grid-2 { gap: 25px; }
+            .grid-3 { grid-template-columns: 1fr 1fr; }
+            .grid-4 { grid-template-columns: 1fr 1fr; }
+            .two-col { gap: 25px; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .page-content { padding: 60px 30px; }
+        }
+
+        @media (max-width: 768px) {
+            .grid-2, .two-col { grid-template-columns: 1fr; }
+            .grid-3, .grid-4 { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .page-content { padding: 40px 20px; }
+            .section-title { font-size: 32px; }
+            .cover-title { font-size: 32px; }
+        }
+
+        @media print {
+            body { background: white; }
+            .card:hover { box-shadow: none; transform: none; }
+            .page { page-break-after: always; }
+        }
+    </style>
+</head>
+<body>
+    <!-- PAGE 1: COVER PAGE -->
+    <div class="page cover-page">
+        <div class="cover-logo">ZENJADE AUTOMATION TECHNOLOGY PRIVATE LIMITED</div>
+        <div class="cover-iso">ISO 9001:2015 CERTIFIED</div>
+        <div class="cover-title">Advanced Software Training Programs</div>
+        <div class="cover-subtitle">
+            Upgrade your software skills with AI-driven technologies designed to create smart, scalable, and job-ready applications
+        </div>
+        <p style="font-size: 20px; opacity: 0.9; margin-top: 30px;">
+           <br>
+            Industry-Expert Led Training | Real-World Projects | 100% Job Support
+        </p>
+ 
+    </div>
+
+    <!-- PAGE 2: INTRODUCTION -->
+    <div class="page">
+        <div class="page-content">
+            <div class="section">
+                <h1 class="section-title">Welcome to Your Success Journey</h1>
+                <p style="margin-top: 50px; font-size: 18px; color: var(--text-light); line-height: 1.9; max-width: 900px;">
+                    Zenjade Automation Technology is India's premier software training organization, dedicated to transforming careers and empowering professionals with cutting-edge technical expertise. With over a decade of excellence in training, we've helped thousands of students launch successful careers with top multinational companies.
+                </p>
+            </div>
+
+            <div class="section" style="margin-top: 60px;">
+                <h2 class="section-subtitle">Why Choose Zenjade?</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon">🎓</div>
+                        <h3>Industry Experts</h3>
+                        <p>Learn from experienced professionals working in our projects. Get real-world insights and best practices.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💻</div>
+                        <h3>Hands-On Training</h3>
+                        <p>1:1 individual sessions with practical projects. Build a real portfolio during your course.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🚀</div>
+                        <h3>100% Job Support</h3>
+                        <p>Guaranteed job support after training. Resume building, interviews, and placement assistance included.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🏆</div>
+                        <h3>Top Placements</h3>
+                        <p>Proven track record with placements in Fortune 500 companies and leading tech firms across India.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🌐</div>
+                        <h3>Flexible Learning</h3>
+                        <p>Choose between online live sessions or offline in-person training. Learn at your own pace.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📜</div>
+                        <h3>ISO Certified</h3>
+                        <p>International quality standards. ISO 9001:2015 certified training and internship certificates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 3: TRAINING PROGRAMS OVERVIEW -->
+    <div class="page">
+        <div class="page-content">
+            <h1 class="section-title">Our Training Programs</h1>
+            
+            <div class="section" style="margin-top: 60px;">
+                <h2 class="section-subtitle">🤖 Artificial Intelligence & Machine Learning</h2>
+                <div class="grid-2">
+                    <div class="program-card">
+                        <h4>Advanced Master Program in Artificial Intelligence & Machine Learning</h4>
+                        <p>Master cutting-edge artificial intelligence and machine learning technologies. Learn deep learning, neural networks, and AI applications for real-world problems.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">AI ML Engineer</span>
+                            <span class="badge">Machine Learning Engineer</span>
+                            <span class="badge">Data Scientist</span>
+                            <span class="badge">AI Product Developer</span>
+                            <span class="badge">AI Architect</span>
+                        </div>
+                    </div>
+                    <div class="program-card">
+                        <h4>Advanced Master Program in AI-Integrated Data Science and Data Analytics with Machine Learning (Python + R)</h4>
+                        <p>Comprehensive training in data science, advanced analytics, and machine learning using Python and R. Extract insights from big data and drive business decisions.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">Data Scientist</span>
+                            <span class="badge">Data Analyst</span>
+                            <span class="badge">Analytics Engineer</span>
+                            <span class="badge">Gen AI Data Scientist</span>
+                            <span class="badge">Test Data Analyst</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">🎨 UI/UX Design & Creative</h2>
+                <div class="program-card">
+                    <h4>Advanced Master Program in AI-Integrated Creative UI/UX Web Design</h4>
+                    <p>Create exceptional user experiences with AI-powered design tools. Learn responsive web design, user research, prototyping, and modern design methodologies to build products users love.</p>
+                    <strong>Job Roles:</strong>
+                    <div class="badge-group">
+                        <span class="badge">UI/UX Designer</span>
+                        <span class="badge">Product Designer</span>
+                        <span class="badge">Visual Designer</span>
+                        <span class="badge">Web Designer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">💼 Full Stack Development</h2>
+                <div class="grid-2">
+                    <div class="program-card">
+                        <h4>Advanced Master Program in Next-Gen AI Integrated Python Full stack Web Development</h4>
+                        <p>Build complete web applications from frontend to backend using Python. Master Django, Flask, REST APIs, databases, and deployment. AI-integrated development practices.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">Python Full Stack Developer</span>
+                            <span class="badge">Backend Python Developer</span>
+                            <span class="badge">Web Developer</span>
+                        </div>
+                    </div>
+                    <div class="program-card">
+                        <h4>Advanced Master Program in Next-Gen AI Integrated Java Full stack Web Development</h4>
+                        <p>Master enterprise-grade Java development. Spring Boot, microservices, REST APIs, and scalable architecture for large-scale applications in corporate environments.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">Java Full Stack Developer</span>
+                            <span class="badge">Backend Java Developer</span>
+                            <span class="badge">Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="program-card" style="margin-top: 25px;">
+                    <h4>Advanced Master Program in AI-Powered Web Development</h4>
+                    <p>Accelerate web development using AI tools. Modern frameworks, responsive design, and best practices for frontend and backend integration.</p>
+                    <strong>Job Roles:</strong>
+                    <div class="badge-group">
+                        <span class="badge">Front End Developer</span>
+                        <span class="badge">React.js Developer</span>
+                        <span class="badge">JavaScript Developer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 4: MORE PROGRAMS -->
+    <div class="page">
+        <div class="page-content">      
+
+            <div class="section" style="margin-top: 60px;">
+                <h2 class="section-subtitle">☁️ Cloud Technologies & DevOps</h2>
+                <div class="grid-2">
+                    <div class="program-card">
+                        <h4>Advanced Master Program in Cloud Computing with AWS, GCP and Azure</h4>
+                        <p>Master multi-cloud architectures. Learn AWS, Google Cloud Platform, and Microsoft Azure. Cloud deployment, scalability, and best practices for enterprise applications.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">Cloud Engineer</span>
+                            <span class="badge">DevOps Engineer</span>
+                            <span class="badge">Cloud Architect</span>
+                        </div>
+                    </div>
+                    <div class="program-card">
+                        <h4>Advanced Master Program in DevOPS</h4>
+                        <p>Expert-level DevOps practices with security integration. CI/CD pipelines, container orchestration, infrastructure as code, and cloud security best practices.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">DevOps Cloud Engineer</span>
+                            <span class="badge">Cloud Security Analyst</span>
+                            <span class="badge">Information Security Engineer</span>
+                            <span class="badge">SOC Analyst</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">🔍 Quality Assurance & Cybersecurity</h2>
+                <div class="grid-2">
+                    <div class="program-card">
+                        <h4>Advanced Master Program in Automation Testing with Selenium and Playwright with Gen AI</h4>
+                        <p>Advanced test automation using latest frameworks. Learn Selenium, Playwright, and AI-powered testing techniques for quality assurance and continuous testing.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">Automation Tester</span>
+                            <span class="badge">Software Test Engineer</span>
+                            <span class="badge">QA Analyst</span>
+                        </div>
+                    </div>
+                    <div class="program-card">
+                        <h4>Advanced Master Program in CyberSecurity</h4>
+                        <p>Comprehensive security training for protecting enterprise systems. Network security, threat analysis, penetration testing, and compliance frameworks.</p>
+                        <strong>Job Roles:</strong>
+                        <div class="badge-group">
+                            <span class="badge">Cybersecurity Analyst</span>
+                            <span class="badge">Security Engineer</span>
+                            <span class="badge">Network Security Specialist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 50px;">
+                <h4>🎯 All Programs Include:</h4>
+                <p>✓ Industry-expert instruction • ✓ Hands-on practical projects • ✓ AI-powered curriculum • ✓ GitHub portfolio integration • ✓ Certification (ISO 9001:2015) • ✓ 100% job support</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 5: ELIGIBILITY & TRAINING FORMAT -->
+    <div class="page">
+        <div class="page-content">
+            <h1 class="section-title">Eligibility & Training Format</h1>
+
+            <div class="section" style="margin-top: 60px;">
+                <div class="two-col">
+                    <div>
+                        <h2 class="section-subtitle">Who Can Join?</h2>
+                        <ul class="feature-list">
+                            <li>B.E / B.Tech graduates from any discipline</li>
+                            <li>Arts & Science graduates (Any subject)</li>
+                            <li>Diploma holders (Any stream)</li>
+                            <li>Working professionals seeking career advancement</li>
+                            <li>Freshers with basic computer knowledge</li>
+                            <li>Experienced IT professionals</li>
+                            <li>Career gap candidates</li>
+                            <li>Non-technical background candidates</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="section-subtitle">Training Format</h2>
+                        <ul class="feature-list">
+                            <li><strong>Mode:</strong> Online & Offline (Live Sessions)</li>
+                            <li><strong>Duration:</strong> 2-3 Months (Flexible scheduling)</li>
+                            <li><strong>Format:</strong> Individual 1:1 Sessions</li>
+                            <li><strong>Location:</strong> Nanganallur, Chennai, Tamil Nadu</li>
+                            <li><strong>Instructors:</strong> Industry Professionals</li>
+                            <li><strong>Batch Size:</strong> One to One Mentorship(online & offline)</li>
+                            <li><strong>Schedule:</strong> Morning, afternoon, and evening batches(9Am-9Pm)</li>
+                            <li><strong>Platform:</strong> Interactive live sessions with screen sharing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">What Makes Our Training Special?</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon">👨‍💼</div>
+                        <h3>Expert Mentors</h3>
+                        <p>Learn from professionals with industry experience working with us.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🛠️</div>
+                        <h3>Real-World Projects</h3>
+                        <p>Build actual projects used by companies. Hands-on practical experience you can showcase.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📊</div>
+                        <h3>AI Curriculum</h3>
+                        <p>AI-powered personalized learning paths. Adaptive content based on your pace and learning style.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🤝</div>
+                        <h3>1:1 Sessions</h3>
+                        <p>Individual attention and personalized learning. Direct access to instructors for all doubts.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💼</div>
+                        <h3>Career Guidance</h3>
+                        <p>Professional career counseling and guidance. Personalized roadmap for your growth.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📱</div>
+                        <h3>Flexible Schedule</h3>
+                        <p>Learn at your own pace. Online or offline. Adjust timing based on your availability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 6: CERTIFICATIONS & CAREER SUPPORT -->
+    <div class="page">
+        <div class="page-content">
+            <h1 class="section-title">Certifications & Career Support</h1>
+
+            <div class="section" style="margin-top: 60px;">
+                <h2 class="section-subtitle">📜 Certifications Provided</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <div class="card-icon">✅</div>
+                        <h3>Training Completion Certificate</h3>
+                        <p>International ISO 9001:2015 certified completion certificate recognizing your skill acquisition.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">✅</div>
+                        <h3>Internship Certificate</h3>
+                        <p>Internship certificate will be provided as per requirement.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box" style="margin-top: 30px;">
+                    <h4>🏆 Professional Portfolio</h4>
+                    <p>
+                        AI-Powered Technical Projects with complete documentation • GitHub repository with professional README • Source code and project demonstrations • 
+                        Performance metrics and project outcomes • Industry-standard best practices implementation
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">💼 100% Job Support Program</h2>
+                <div class="grid-2">
+                    <div>
+                        <h4 style="color: var(--primary); font-weight: 700; margin-bottom: 15px; font-size: 18px;">Professional Development</h4>
+                        <ul class="feature-list">
+                            <li>Professional Resume Development & Optimization</li>
+                            <li>LinkedIn Profile Enhancement</li>
+                            <li>Portfolio Building & Showcase</li>
+                            <li>Cover Letter Writing Guidance</li>
+                            <li>Interview Preparation Materials</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); font-weight: 700; margin-bottom: 15px; font-size: 18px;">Interview Preparation</h4>
+                        <ul class="feature-list">
+                            <li>Technical Mock Interviews</li>
+                            <li>HR Interview Coaching</li>
+                            <li>Behavioral Interview Practice</li>
+                            <li>Technical Discussion</li>
+                            <li>Salary Negotiation Guidance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid-2" style="margin-top: 25px;">
+                    <div>
+                        <h4 style="color: var(--primary); font-weight: 700; margin-bottom: 15px; font-size: 18px;">Soft Skills Training</h4>
+                        <ul class="feature-list">
+                            <li>Communication Skills Development</li>
+                            <li>Personality Development Training</li>
+                            <li>Professional Etiquette</li>
+                            <li>Leadership & Team Skills</li>
+                            <li>Time Management & Productivity</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); font-weight: 700; margin-bottom: 15px; font-size: 18px;">Job Placement Support</h4>
+                        <ul class="feature-list">
+                            <li>Placement Drive Access (Top MNCs)</li>
+                            <li>Dedicated Job Support Team</li>
+                            <li>Pan-India Job Opportunities</li>
+                            <li>Internship to Full-Time Conversion</li>
+                            <li>Post-Placement Support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 30px;">
+                <h4>🎯 Placement Record</h4>
+                <p>
+                    Zenjade has successfully placed thousands of students in reputed organizations including Fortune 500 companies, 
+                    MNCs, and leading tech firms across India. View our <a href="https://zenjadeautomation.com/software-placements/" 
+                    style="color: var(--accent); text-decoration: none; font-weight: 600;">placement records and success stories</a>.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 7: REGISTRATION & PRICING -->
+    <div class="page">
+        <div class="page-content">
+            <h1 class="section-title">Registration & Pricing</h1>
+
+            <div class="section" style="margin-top: 60px;">
+                <div class="highlight-box">
+                    <h4></h4>
+                    <p style="font-size: 18px; font-weight: 700; color: var(--primary);">Registration Deadline: 25 May 2026</p>
+                    <p style="margin-top: 10px;">
+                        Limited seats available! Early registration ensures priority placement in your preferred batch and time slot. 
+                        Don't miss this opportunity to transform your career.
+                    </p>
+                </div>
+
+                <h2 class="section-subtitle" style="margin-top: 50px;">📅 Batch Start Dates - June 2026</h2>
+                <div class="dates-grid">
+                    <div class="date-badge">01 June </div>
+                    <div class="date-badge">03 June</div>
+                    <div class="date-badge">05 June</div>
+                    <div class="date-badge">06 June</div>
+                    <div class="date-badge">08 June</div>
+                    <div class="date-badge">09 June</div>
+                    <div class="date-badge">10 June</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">💰 Special Pricing Offer - Rs.2000-/</h2>
+                <div class="pricing-section">
+                    <div class="pricing-item">
+                        <strong>Total Training Fees</strong>
+                        <span>₹ 15,000</span>
+                    </div>
+                    <div class="pricing-item">
+                        <strong>Special Discount</strong>
+                        <span> ₹ (-2,000)</span>
+                    </div>
+                        <div class="pricing-item">
+                        <strong>Registration</strong>
+                        <span>₹ 1,000</span>
+                    </div>
+                    <div class="pricing-item">
+                        <strong>Training Fees - Installment 1 (Due in date of Joining)</strong>
+                        <span>₹ 6,000</span>
+                    </div>
+                    <div class="pricing-item">
+                        <strong>Training Fees - Installment 2 (Due in date of Joining)</strong>
+                        <span>₹ 6,000</span>
+                    </div>
+                    <div class="pricing-total">
+                        <span>TOTAL TRAINING INVESTMENT (Rs.15000 Special discount - Rs.2000-/)</span>
+                        <span>₹ 13,000</span>
+                    </div>
+                    <p class="pricing-note">
+                        💡 <strong>Flexible Payment Plan:</strong> Choose convenient payment dates. No hidden charges. 
+                        This is a limited-time special offer exclusively for 2026 intake. 
+                        Avail incredible discounts on premium training programs before this offer expires!
+                    </p>
+                </div>
+
+                <div class="highlight-box">
+                    <h4>✨ What's Included in the Program Fee?</h4>
+                    <p>
+                        ✓ 2-3 months of comprehensive training • ✓ 1:1 individual mentoring sessions • ✓ Real-world project work • 
+                        ✓ ISO 9001:2015 certificates • ✓ Professional portfolio development • ✓ Mock interviews & HR coaching • 
+                        ✓ Job placement support • ✓ Lifetime access to course materials • ✓ Soft skills training
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 8: CONTACT & ENROLLMENT -->
+    <div class="page">
+        <div class="page-content">
+            <h1 class="section-title">Contact & Enrollment</h1>
+
+            <div class="section" style="margin-top: 60px;">
+                <h2 class="section-subtitle">Get In Touch Today!</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-label">Our Training Location</div>
+                        <div class="contact-value">
+                            No. 22, 2nd Floor, Balaji Nagar, 7th Street, Nanganallur, Chennai – 600061, Tamil Nadu, India
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-label">Contact Number</div>
+                        <div class="contact-value">
+                            <a href="tel:+918925360334">+91 89253 60334 / +91 9944209558</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-label">Email Address</div>
+                        <div class="contact-value">
+                            <a href="mailto:theerthamalai@zenjadeautomation.com">theerthamalai@zenjadeautomation.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🌐</div>
+                        <div class="contact-label">Official Website</div>
+                        <div class="contact-value">
+                            <a href="https://zenjadeautomation.com/" target="_blank">www.zenjadeautomation.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🏆</div>
+                        <div class="contact-label">Placement Records</div>
+                        <div class="contact-value">
+                            <a href="https://zenjadeautomation.com/software-placements/" target="_blank">View Success Stories & Placements</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🔢</div>
+                        <div class="contact-label">GST Registration</div>
+                        <div class="contact-value">
+                            33AACCZ3045M1Z6
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">Placement Coordinator</h2>
+                <div class="highlight-box" style="text-align: center; padding: 40px;">
+                    <p style="font-size: 24px; font-weight: 700; color: var(--primary); margin-bottom: 10px;">
+                        Mr. Theerthamalai
+                    </p>
+                    <p style="font-size: 18px; color: var(--secondary); font-weight: 600; margin-bottom: 5px;">
+                        Senior Business Development Manager
+                    </p>
+                    <p style="font-size: 16px; color: var(--text-light); margin-top: 15px;">
+                        <strong>Phone:</strong> +91 89253 60334<br>
+                        <strong>Email:</strong> theerthamalai@zenjadeautomation.com
+                    </p>
+                    <p style="font-size: 14px; color: var(--text-light); margin-top: 20px; font-style: italic;">
+                        Your dedicated point of contact for enrollment, schedule, and any queries regarding the training programs.
+                    </p>
+                </div>
+            </div>
+  <div class="section">
+                <h2 class="section-subtitle">Department Of HR</h2>
+                <div class="highlight-box" style="text-align: center; padding: 40px;">
+                    <p style="font-size: 24px; font-weight: 700; color: var(--primary); margin-bottom: 10px;">
+                        Mr. Karthick V
+                    </p>
+                    <p style="font-size: 18px; color: var(--secondary); font-weight: 600; margin-bottom: 5px;">
+                        Senior Human Resource
+                    </p>
+                    <p style="font-size: 16px; color: var(--text-light); margin-top: 15px;">
+                        <strong>Phone:</strong> +91 9944209558<br>
+                        <strong>Email:</strong> theerthamalai@zenjadeautomation.com
+                    </p>
+                    <p style="font-size: 14px; color: var(--text-light); margin-top: 20px; font-style: italic;">
+                        Your dedicated point of contact for enrollment, schedule, and any queries regarding the training programs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-subtitle">📋 How to Enroll?</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 1: Contact Us</div>
+                        <div class="timeline-desc">Call Mr. Theerthamalai at +91 89253 60334 or email us to discuss your training needs.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 2: Choose Your Program</div>
+                        <div class="timeline-desc">Select from our comprehensive range of training programs based on your career goals.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 3: Select Batch & Mode</div>
+                        <div class="timeline-desc">Pick your preferred batch date (18-25 May) and training mode (Online or Offline).</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 4: Complete Registration</div>
+                        <div class="timeline-desc">Pay the registration fee (₹1,000) to secure your seat before 16 May 2026.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 5: Start Training</div>
+                        <div class="timeline-desc">Attend orientation and begin your journey to career transformation. Pay Installment 1 on joining.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 6: Complete Training</div>
+                        <div class="timeline-desc">Complete 2-3 months of intensive training with hands-on projects and mentorship.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">Step 7: Launch Your Career</div>
+                        <div class="timeline-desc">Receive certification, get job support, and secure placements in top companies.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 9: FINAL PAGE -->
+    <div class="page" style="background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; color: white; text-align: center; padding: 40px;">
+        <h1 style="font-size: 48px; font-weight: 800; margin-bottom: 20px;">Transform Your Career Today!</h1>
+        <p style="font-size: 24px; max-width: 800px; margin-bottom: 30px; line-height: 1.7; opacity: 0.95;">
+            Join thousands of successful professionals who have transformed their careers through Zenjade Automation's comprehensive training programs.
+        </p>
+        
+        <div style="background: white; color: var(--text-dark); padding: 40px; border-radius: 12px; max-width: 600px; margin: 30px 0;">
+            <h2 style="color: var(--primary); margin-bottom: 20px; font-size: 28px;">🚀 Ready to Get Started?</h2>
+            <p style="font-size: 18px; margin-bottom: 25px; color: var(--text-light);">
+                Limited seats available for 2026 intake. Register now before the deadline!
+            </p>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                <a href="tel:+918925360334" style="background: var(--accent); color: white; padding: 15px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block;">CALL NOW</a>
+                <a href="mailto:theerthamalai@zenjadeautomation.com" style="background: var(--secondary); color: white; padding: 15px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px; display: inline-block;">EMAIL US</a>
+            </div>
+        </div>
+
+        <p style="font-size: 16px; margin-top: 40px; opacity: 0.9; max-width: 800px; line-height: 1.8;">
+            Don't let this opportunity pass by. Invest in your future today and unlock endless career possibilities with Zenjade Automation Technology.
+        </p>
+
+        <div style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.3);">
+            <p style="font-size: 14px; opacity: 0.85;">© 2026 Zenjade Automation Technology Private Limited | ISO 9001:2015 Certified</p>
+            <p style="font-size: 14px; opacity: 0.85; margin-top: 10px;">Empowering Technology Professionals Globally</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer" style="page-break-inside: avoid;">
+        <p style="font-size: 14px;">
+            © 2026 ZENJADE AUTOMATION TECHNOLOGY PRIVATE LIMITED
+        </p>
+        <p style="font-size: 14px;">
+            All Rights Reserved | ISO 9001:2015 Certified Training Organization
+        </p>
+        <p class="footer-highlight">
+            Transform Your Career | Build Your Future | 100% Job Support | Top MNC Placements
+        </p>
+        <p style="font-size: 13px; margin-top: 20px; opacity: 0.9;">
+            Address: No. 22, 2nd Floor, Balaji Nagar, 7th Street, Nanganallur, Chennai – 600061, TN, India<br>
+            Contact: +91 89253 60334 | Email: theerthamalai@zenjadeautomation.com<br>
+            Website: www.zenjadeautomation.com | Placements: www.zenjadeautomation.com/software-placements/
+        </p>
+    </div>
+</body>
+</html>
